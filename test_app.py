@@ -5,4 +5,4 @@ def test_home_page():
     response = tester.get("/")
 
     assert response.status_code == 200
-    assert b"Welcome to Flask Ci/CD" in response.data
+    assert b"Welcome to CI-CD Project" in response.data
